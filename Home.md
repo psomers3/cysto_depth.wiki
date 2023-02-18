@@ -2,4 +2,10 @@ Welcome to the cysto_depth wiki!
 
 ![search](https://user-images.githubusercontent.com/37300408/219857178-3d88419e-4581-46fd-b965-93a60b73e366.gif)
 
+Copyable path to a local file:
+
+```
+/Users/peter/Desktop/hyperparameter_test.numbers
+```
+
 ![real_vessels](https://user-images.githubusercontent.com/37300408/219854643-273575fe-84df-47a6-97c8-fed533e9cdd3.png)
